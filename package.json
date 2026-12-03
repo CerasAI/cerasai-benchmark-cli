@@ -1,0 +1,26 @@
+{
+  "name": "cerasai-benchmark-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency SSE streaming TTFT and token throughput benchmark CLI for the CerasAI Inference API.",
+  "type": "module",
+  "main": "src/benchmark.mjs",
+  "bin": {
+    "cerasai-bench": "bin/cerasai-bench.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/benchmark.test.mjs",
+    "bench": "node bin/cerasai-bench.mjs"
+  },
+  "keywords": [
+    "cerasai",
+    "benchmark",
+    "ttft",
+    "throughput",
+    "sse",
+    "inference"
+  ],
+  "license": "MIT"
+}
