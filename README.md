@@ -29,6 +29,7 @@ node bin/cerasai-bench.mjs --model moonshotai/Kimi-K3.1-Pro --runs 3 --max-token
 | `zai-org/GLM-5.3-Fast` | Z.ai | $1.54 | $0.286 | $4.84 |
 | `zai-org/GLM-5.3-Flash-Fast` | Z.ai | $0.165 | $0.033 | $0.55 |
 | `moonshotai/Kimi-K3.1-Pro` | Moonshot ai | $6.00 | $0.30 | $30.00 |
+| `Cerasai/Qwen4-35B-A3B-Uncensored-Q8-GGUF` | Mistral ai | $0.00 | $0.00 | $0.00 |
 
 _Auto-synced from [`GET https://api.cerasai.cloud/v1/models`](https://api.cerasai.cloud/v1/models)._
 <!-- CERASAI_MODELS_END -->
